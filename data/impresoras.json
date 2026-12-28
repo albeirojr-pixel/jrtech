@@ -11,7 +11,7 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Brother_logo.svg/250px-Brother_logo.svg.png?_=20120913042823"
       },
       "marca": "BROTHER",
-      "modelo": "LASER HL-L2405W",
+      "modelo": "BROTHER LASER HL-L2405W",
       "especificaciones_texto": "IMPRESORA BROTHER LASER HL-L2405W - MONOCROMATICA - WIFI DOBLE BANDA - HASTA 30PPM",
       "precio": 599990,
       "foto": "https://www.hltecnologia.com/wp-content/uploads/2025/06/brother_hl_l2405w_monochrome_b_w_laser_1802558.jpg"
@@ -27,7 +27,7 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HP_logo_2012.svg/250px-HP_logo_2012.svg.png"
       },
       "marca": "HP",
-      "modelo": "LASERJET M111W",
+      "modelo": "HP LASERJET M111W",
       "especificaciones_texto": "IMPRESORA HP LASERJET M111W - MONOCROMATICA - WIFI - 7MD68A#BGJ",
       "precio": 644990,
       "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUdEZG5ifJbY6lXUvSnNE_e-bNd_iT3bJ7Mw&s"
@@ -43,7 +43,7 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HP_logo_2012.svg/250px-HP_logo_2012.svg.png"
       },
       "marca": "HP",
-      "modelo": "LASERJET M141W",
+      "modelo": "HP LASERJET M141W",
       "especificaciones_texto": "IMPRESORA HP LASERJET M141W - MONOCROMATICA - WIFI - MULTIFUNCIONAL - HASTA 21 PPM - 7MD74A#BGJ",
       "precio": 844990,
       "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4Xx-ARViKVOfKIPEM2TaYjwmhRX-Xi_87kg&s"
@@ -59,7 +59,7 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Brother_logo.svg/250px-Brother_logo.svg.png?_=20120913042823"
       },
       "marca": "BROTHER",
-      "modelo": "LASER DCP-L2640DW",
+      "modelo": "BROTHER LASER DCP-L2640DW",
       "especificaciones_texto": "IMPRESORA BROTHER LASER DCP-L2640DW - MONOCROMATICA - WIFI - MULTIFUNCIONAL - ADF - IMPRESION DUPLEX - PUERTO ETHERNET - HASTA 36PPM",
       "precio": 949990,
       "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs5N891_V9ZYUnJzDfaNyQfVzhxqOUNWS8nQ&s"
@@ -75,7 +75,7 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HP_logo_2012.svg/250px-HP_logo_2012.svg.png"
       },
       "marca": "HP",
-      "modelo": "LASERJET M408DN",
+      "modelo": "HP LASERJET M408DN",
       "especificaciones_texto": "IMPRESORA HP LASERJET M408DN - MONOCROMATICA - IMPRESION DUPLEX - PUERTO ETHERNET - HASTA 42PPM - 7UQ75A#BGJ",
       "precio": 1174990,
       "foto": "https://www.castordata.com.co/web/image/product.product/2505/image_1920?unique=c1193ef"
@@ -91,7 +91,7 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HP_logo_2012.svg/250px-HP_logo_2012.svg.png"
       },
       "marca": "HP",
-      "modelo": "LASERJET PRO 3003DW",
+      "modelo": "HP LASERJET PRO 3003DW",
       "especificaciones_texto": "IMPRESORA HP LASERJET PRO 3003DW - MONOCROMATICA - WIFI - IMPRESION DUPLEX - PUERTO ETHERNET - HASTA 35PPM - 3G654A#BGJ",
       "precio": 1219990,
       "foto": "https://http2.mlstatic.com/D_NQ_NP_666448-MLU74219532151_012024-O.webp"
@@ -107,7 +107,7 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Canon_logo.svg/120px-Canon_logo.svg.png"
       },
       "marca": "CANON",
-      "modelo": "IMAGEFORCE 1643F",
+      "modelo": "CANON IMAGEFORCE 1643F",
       "especificaciones_texto": "IMPRESORA CANON IMAGEFORCE 1643F - LASER - MONOCROMATICA - MUTIFUNCIONAL- DUPLEX - WIFI - ETHERNET - FAX - HASTA 45PPM",
       "precio": 1564990,
       "foto": "https://lexco.com.co/wp-content/uploads/2026/05/canon-imageforce-1643f-multifuncional-frontal-1.webp"
@@ -123,8 +123,8 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HP_logo_2012.svg/250px-HP_logo_2012.svg.png"
       },
       "marca": "HP",
-      "modelo": "LASERJET ENTERPRISE M430F",
-      "especificaciones_texto": "IMPRESORA HP LASERJET ENTERPRISE M430F - MONOCROMATICA - MULTIFUNCIONAL - DUPLEX - FAX - ETHERNET - ADMINISTRABLE - HASTA 42PPM -3PZ55A#BGJ",
+      "modelo": "HP LASERJET ENTERPRISE M430F",
+      "especificaciones_texto": "IMPRESORA HP LASERJET ENTERPRISE M430F - MONOCROMATICA - MULTIFUNCIONAL - DUPLEX - FAX - ETHERNET - ADMINISTRABLE - HASTA 42PPM -3PZ55A#BGJ$",
       "precio": 1959990,
       "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPJ2fj997hFN31is-7SNhkLQz1Qic1Dw8ErTXanngtUq8wgs-nqmXj_kUI&s=10"
     },
@@ -139,8 +139,8 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HP_logo_2012.svg/250px-HP_logo_2012.svg.png"
       },
       "marca": "HP",
-      "modelo": "LASERJET PRO MFP 4103FDW",
-      "especificaciones_texto": "IMPRESORA HP LASERJET PRO MFP 4103FDW - MONOCROMATICA - MULTIFUNCIONAL - IMPRESION DUPLEX - WIFI - ETHERNET - FAX - HASTA 42PPM -2Z629A#BGJ",
+      "modelo": "HP LASERJET PRO MFP 4103FDW",
+      "especificaciones_texto": "IMPRESORA HP LASERJET PRO MFP 4103FDW - MONOCROMATICA - MULTIFUNCIONAL - IMPRESION DUPLEX - WIFI - ETHERNET - FAX - HASTA 42PPM -2Z629A#BGJ $",
       "precio": 1984990,
       "foto": "https://co-media.hptiendaenlinea.com/catalog/product/2/Z/2Z629A-1_T1685390707.png"
     },
@@ -155,13 +155,77 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HP_logo_2012.svg/250px-HP_logo_2012.svg.png"
       },
       "marca": "HP",
-      "modelo": "LASERJET PRO COLOR MFP 4303FDW",
+      "modelo": "HP LASERJET PRO COLOR MFP 4303FDW",
       "especificaciones_texto": "IMPRESORA HP LASERJET PRO COLOR MFP 4303FDW - LASER COLOR - MULTIFUNCIONAL - DUPLEX - WIFI - ETHERNET - FAX - HASTA 35PPM - 5HH67A#BGJ",
-      "precio": 2704990,
+      "precio": 3664990,
       "foto": "https://puntoscolombia.vtexassets.com/arquivos/ids/27385514-1200-auto?v=638542542072330000&width=1200&height=auto&aspect=true"
     },
     {
       "id": "IMP10",
+      "specs": {
+        "tipo": "Multifuncional",
+        "tecnologia": "Tinta Continua",
+        "color": "A Color",
+        "duplex": "No",
+        "conectividad": "USB",
+        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Canon_logo.svg/120px-Canon_logo.svg.png"
+      },
+      "marca": "CANON",
+      "modelo": "CANON G2170",
+      "especificaciones_texto": "CANON G2170 - MULTIFUNCIONAL -TINTA CONTINUA - USB - AMPLIA Y REDUCE - PANEL LCD",
+      "precio": 629990,
+      "foto": "https://www.computadoresenbogota.com/market/wp-content/uploads/2025/11/CnP_28112025_053222.png"
+    },
+    {
+      "id": "IMP11",
+      "specs": {
+        "tipo": "Multifuncional",
+        "tecnologia": "Tinta Continua",
+        "color": "A Color",
+        "duplex": "No",
+        "conectividad": "Wi-Fi",
+        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Canon_logo.svg/120px-Canon_logo.svg.png"
+      },
+      "marca": "CANON",
+      "modelo": "CANON G3170",
+      "especificaciones_texto": "CANON G3170 - MULTIFUNCIONAL -TINTA CONTINUA - WIFI - AMPLIA Y REDUCE - PANEL LCD",
+      "precio": 724990,
+      "foto": "https://www.ktronix.com/medias/013803351521-001-750Wx750H?context=bWFzdGVyfGltYWdlc3wxMjE0NHxpbWFnZS93ZWJwfGFEQmxMMmcyTXk4eE5ETTJOVGt5TlRRME1UVTJOaTh3TVRNNE1ETXpOVEUxTWpGZk1EQXhYemMxTUZkNE56VXdTQXxlOTA0ZWEyMTQ5NTNiZDZmMjJhY2YzODBlYjkyYjNmODk4NmZmMDZkYmNkMDYwZjMyZmE0MDViNWQ4MmZlZTU2"
+    },
+    {
+      "id": "IMP12",
+      "specs": {
+        "tipo": "Multifuncional",
+        "tecnologia": "Tinta Continua",
+        "color": "A Color",
+        "duplex": "Sí",
+        "conectividad": "Wi-Fi",
+        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Canon_logo.svg/120px-Canon_logo.svg.png"
+      },
+      "marca": "CANON",
+      "modelo": "CANON G3180",
+      "especificaciones_texto": "CANON G3180 - MULTIFUNCIONAL -TINTA CONTINUA - WIFI - AMPLIA Y REDUCE - PANEL LCD - DUPLEX + OBSEQUIO KIT DE MANTENIMIENTO MC-G07 (7CH167)",
+      "precio": 869990,
+      "foto": "https://www.computadoresenbogota.com/market/wp-content/uploads/2025/09/descarga.jpg"
+    },
+    {
+      "id": "IMP13",
+      "specs": {
+        "tipo": "Multifuncional",
+        "tecnologia": "Tinta Continua",
+        "color": "A Color",
+        "duplex": "No",
+        "conectividad": "Wi-Fi",
+        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Canon_logo.svg/120px-Canon_logo.svg.png"
+      },
+      "marca": "CANON",
+      "modelo": "CANON G4170",
+      "especificaciones_texto": "CANON G4170 - MULTIFUNCIONAL -TINTA CONTINUA - WIFI - ADF - FAX - AMPLIA Y REDUCE - PANEL LCD",
+      "precio": 994990,
+      "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbSoozdM7BbgLFXCeqBApfNbPbamInPY9TgjV2bVGiUQ&s=10"
+    },
+    {
+      "id": "IMP14",
       "specs": {
         "tipo": "Solo Impresión",
         "tecnologia": "Tinta Continua",
@@ -171,74 +235,10 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HP_logo_2012.svg/250px-HP_logo_2012.svg.png"
       },
       "marca": "HP",
-      "modelo": "SMART TANK 210 -TINTA CONTINUA",
+      "modelo": "HP SMART TANK 210 -TINTA CONTINUA",
       "especificaciones_texto": "IMPRESORA HP SMART TANK 210 -TINTA CONTINUA - USB - WIFI - CON DISPLAY LCD - 3D4L3AA#AKY",
       "precio": 664990,
       "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_826281-MCO77016342863_062024-F.webp"
-    },
-    {
-      "id": "IMP11",
-      "specs": {
-        "tipo": "Multifuncional",
-        "tecnologia": "Tinta Continua",
-        "color": "A Color",
-        "duplex": "No",
-        "conectividad": "Wi-Fi + USB",
-        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HP_logo_2012.svg/250px-HP_logo_2012.svg.png"
-      },
-      "marca": "HP",
-      "modelo": "SMART TANK 585 MULTIFUNCIONAL -TINTA CONTINUA",
-      "especificaciones_texto": "IMPRESORA HP SMART TANK 585 MULTIFUNCIONAL -TINTA CONTINUA - USB - WIFI - CON DISPLAY LCD - 1F3YA4#AKY",
-      "precio": 734990,
-      "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdXAbcPHqVtKxeGrsmFj4Jq4be6d8jXaJabQ&s"
-    },
-    {
-      "id": "IMP12",
-      "specs": {
-        "tipo": "Multifuncional",
-        "tecnologia": "Tinta Continua",
-        "color": "A Color",
-        "duplex": "No",
-        "conectividad": "Wi-Fi",
-        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HP_logo_2012.svg/250px-HP_logo_2012.svg.png"
-      },
-      "marca": "HP",
-      "modelo": "SMART TANK 530",
-      "especificaciones_texto": "IMPRESORA HP SMART TANK 530 - MULTIFUNCIONAL - ADF - WIFI - AMPLIA Y REDUCE - TINTA CONTINUA - 4SB24A#AKY",
-      "precio": 1039990,
-      "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3WhgUvq0208zFWp0LEQvYlVn2_iEDgAeNGQ&s"
-    },
-    {
-      "id": "IMP13",
-      "specs": {
-        "tipo": "Multifuncional",
-        "tecnologia": "Tinta Continua",
-        "color": "A Color",
-        "duplex": "Sí",
-        "conectividad": "Wi-Fi",
-        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HP_logo_2012.svg/250px-HP_logo_2012.svg.png"
-      },
-      "marca": "HP",
-      "modelo": "SMART TANK 750",
-      "especificaciones_texto": "IMPRESORA HP SMART TANK 750 - MULTIFUNCIONAL - ADF - DUPLEX EN IMPRESION - WIFI - TINTA CONTINUA - 6UU47A#AKY",
-      "precio": 1284990,
-      "foto": "https://media.falabella.com/falabellaCO/128452848_01/w=1500,h=1500,fit=cover"
-    },
-    {
-      "id": "IMP14",
-      "specs": {
-        "tipo": "Multifuncional",
-        "tecnologia": "Tinta Continua",
-        "color": "A Color",
-        "duplex": "No",
-        "conectividad": "USB",
-        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Brother_logo.svg/250px-Brother_logo.svg.png?_=20120913042823"
-      },
-      "marca": "BROTHER",
-      "modelo": "MULTIFUNCIONAL BROTHER DCP-T230 - AMPLIA Y REDUCE - USB - TI",
-      "especificaciones_texto": "IMPRESORA MULTIFUNCIONAL BROTHER DCP-T230 - AMPLIA Y REDUCE - USB - TINTA CONTINUA",
-      "precio": 604990,
-      "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEaj-YUTxdAo3V-KcfRlpkfiSX-sw0epOBMw&s"
     },
     {
       "id": "IMP15",
@@ -248,13 +248,13 @@
         "color": "A Color",
         "duplex": "No",
         "conectividad": "Wi-Fi + USB",
-        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Brother_logo.svg/250px-Brother_logo.svg.png?_=20120913042823"
+        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HP_logo_2012.svg/250px-HP_logo_2012.svg.png"
       },
-      "marca": "BROTHER",
-      "modelo": "MULTIFUNCIONAL BROTHER DCP-T430W - WIFI - AMPLIA Y REDUCE -",
-      "especificaciones_texto": "IMPRESORA MULTIFUNCIONAL BROTHER DCP-T430W - WIFI - AMPLIA Y REDUCE - USB - TINTA CONTINUA",
-      "precio": 764990,
-      "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRayYOU9EzxeTvmiD7SlhflSRklfNZ5-w-dWw&s"
+      "marca": "HP",
+      "modelo": "HP SMART TANK 585 MULTIFUNCIONAL -TINTA CONTINUA",
+      "especificaciones_texto": "IMPRESORA HP SMART TANK 585 MULTIFUNCIONAL -TINTA CONTINUA - USB - WIFI - CON DISPLAY LCD - 1F3YA4#AKY",
+      "precio": 734990,
+      "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdXAbcPHqVtKxeGrsmFj4Jq4be6d8jXaJabQ&s"
     },
     {
       "id": "IMP16",
@@ -262,15 +262,15 @@
         "tipo": "Multifuncional",
         "tecnologia": "Tinta Continua",
         "color": "A Color",
-        "duplex": "Sí",
-        "conectividad": "Wi-Fi + USB",
-        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Brother_logo.svg/250px-Brother_logo.svg.png?_=20120913042823"
+        "duplex": "No",
+        "conectividad": "Wi-Fi",
+        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HP_logo_2012.svg/250px-HP_logo_2012.svg.png"
       },
-      "marca": "BROTHER",
-      "modelo": "MULTIFUNCIONAL BROTHER DCP-T730DW - DUPLEX - WIFI - ADF - AM",
-      "especificaciones_texto": "IMPRESORA MULTIFUNCIONAL BROTHER DCP-T730DW - DUPLEX - WIFI - ADF - AMPLIA Y REDUCE - USB - PANTALLA LCD - TINTA CONTINUA",
-      "precio": 894990,
-      "foto": "https://http2.mlstatic.com/D_Q_NP_976209-MCO92282990146_092025-F.webp"
+      "marca": "HP",
+      "modelo": "HP SMART TANK 530",
+      "especificaciones_texto": "IMPRESORA HP SMART TANK 530 - MULTIFUNCIONAL - ADF - WIFI - AMPLIA Y REDUCE - TINTA CONTINUA - 4SB24A#AKY",
+      "precio": 1039990,
+      "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3WhgUvq0208zFWp0LEQvYlVn2_iEDgAeNGQ&s"
     },
     {
       "id": "IMP17",
@@ -279,14 +279,14 @@
         "tecnologia": "Tinta Continua",
         "color": "A Color",
         "duplex": "Sí",
-        "conectividad": "Wi-Fi + Ethernet (Red) + USB",
-        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Brother_logo.svg/250px-Brother_logo.svg.png?_=20120913042823"
+        "conectividad": "Wi-Fi",
+        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HP_logo_2012.svg/250px-HP_logo_2012.svg.png"
       },
-      "marca": "BROTHER",
-      "modelo": "MULTIFUNCIONAL BROTHER DCP-T830DW - DUPLEX - WIFI - ADF - RE",
-      "especificaciones_texto": "IMPRESORA MULTIFUNCIONAL BROTHER DCP-T830DW - DUPLEX - WIFI - ADF - RED ETHERNET - PUERTO USB - 2 BANDEJAS",
-      "precio": 1229990,
-      "foto": "https://www.computadoresenbogota.com/market/wp-content/uploads/2026/04/images-2.jpg"
+      "marca": "HP",
+      "modelo": "HP SMART TANK 750",
+      "especificaciones_texto": "IMPRESORA HP SMART TANK 750 - MULTIFUNCIONAL - ADF - DUPLEX EN IMPRESION - WIFI - TINTA CONTINUA - 6UU47A#AKY",
+      "precio": 1284990,
+      "foto": "https://media.falabella.com/falabellaCO/128452848_01/w=1500,h=1500,fit=cover"
     },
     {
       "id": "IMP18",
@@ -296,16 +296,64 @@
         "color": "A Color",
         "duplex": "No",
         "conectividad": "USB",
-        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Epson_logo.svg/330px-Epson_logo.svg.png"
+        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Brother_logo.svg/250px-Brother_logo.svg.png?_=20120913042823"
       },
-      "marca": "EPSON",
-      "modelo": "L3210",
-      "especificaciones_texto": "IMPRESORA EPSON L3210 - RECARGA CONTINUA - MULTIFUNCIONAL - USB",
-      "precio": 799990,
-      "foto": "https://mediaserver.goepson.com/adaptivemedia/rendition?id=bc9e9d35c0c1b88ed4fb2a03736ece2ae9969c94&vid=bc9e9d35c0c1b88ed4fb2a03736ece2ae9969c94&prid=515Wx515H&clid=SAPDAM&prclid=productpictures&assetDescr=L3210_SPT_C11CJ68301_384x286"
+      "marca": "BROTHER",
+      "modelo": "BROTHER DCP-T230",
+      "especificaciones_texto": "IMPRESORA MULTIFUNCIONAL BROTHER DCP-T230 - AMPLIA Y REDUCE - USB - TINTA CONTINUA",
+      "precio": 604990,
+      "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEaj-YUTxdAo3V-KcfRlpkfiSX-sw0epOBMw&s"
     },
     {
       "id": "IMP19",
+      "specs": {
+        "tipo": "Multifuncional",
+        "tecnologia": "Tinta Continua",
+        "color": "A Color",
+        "duplex": "No",
+        "conectividad": "Wi-Fi + USB",
+        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Brother_logo.svg/250px-Brother_logo.svg.png?_=20120913042823"
+      },
+      "marca": "BROTHER",
+      "modelo": "BROTHER DCP-T430W",
+      "especificaciones_texto": "IMPRESORA MULTIFUNCIONAL BROTHER DCP-T430W - WIFI - AMPLIA Y REDUCE - USB - TINTA CONTINUA",
+      "precio": 764990,
+      "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRayYOU9EzxeTvmiD7SlhflSRklfNZ5-w-dWw&s"
+    },
+    {
+      "id": "IMP20",
+      "specs": {
+        "tipo": "Multifuncional",
+        "tecnologia": "Tinta Continua",
+        "color": "A Color",
+        "duplex": "Sí",
+        "conectividad": "Wi-Fi + USB",
+        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Brother_logo.svg/250px-Brother_logo.svg.png?_=20120913042823"
+      },
+      "marca": "BROTHER",
+      "modelo": "BROTHER DCP-T730DW",
+      "especificaciones_texto": "IMPRESORA MULTIFUNCIONAL BROTHER DCP-T730DW - DUPLEX - WIFI - ADF - AMPLIA Y REDUCE - USB - PANTALLA LCD - TINTA CONTINUA",
+      "precio": 894990,
+      "foto": "https://http2.mlstatic.com/D_Q_NP_976209-MCO92282990146_092025-F.webp"
+    },
+    {
+      "id": "IMP21",
+      "specs": {
+        "tipo": "Multifuncional",
+        "tecnologia": "Tinta Continua",
+        "color": "A Color",
+        "duplex": "Sí",
+        "conectividad": "Wi-Fi + Ethernet (Red) + USB",
+        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Brother_logo.svg/250px-Brother_logo.svg.png?_=20120913042823"
+      },
+      "marca": "BROTHER",
+      "modelo": "BROTHER DCP-T830DW",
+      "especificaciones_texto": "IMPRESORA MULTIFUNCIONAL BROTHER DCP-T830DW - DUPLEX - WIFI - ADF - RED ETHERNET - PUERTO USB - 2 BANDEJAS",
+      "precio": 1229990,
+      "foto": "https://www.computadoresenbogota.com/market/wp-content/uploads/2026/04/images-2.jpg"
+    },
+    {
+      "id": "IMP22",
       "specs": {
         "tipo": "Multifuncional",
         "tecnologia": "Tinta Continua",
@@ -315,13 +363,29 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Epson_logo.svg/330px-Epson_logo.svg.png"
       },
       "marca": "EPSON",
-      "modelo": "L3310",
+      "modelo": "EPSON L3210",
+      "especificaciones_texto": "IMPRESORA EPSON L3210 - RECARGA CONTINUA - MULTIFUNCIONAL - USB",
+      "precio": 804990,
+      "foto": "https://mediaserver.goepson.com/adaptivemedia/rendition?id=bc9e9d35c0c1b88ed4fb2a03736ece2ae9969c94&vid=bc9e9d35c0c1b88ed4fb2a03736ece2ae9969c94&prid=515Wx515H&clid=SAPDAM&prclid=productpictures&assetDescr=L3210_SPT_C11CJ68301_384x286"
+    },
+    {
+      "id": "IMP23",
+      "specs": {
+        "tipo": "Multifuncional",
+        "tecnologia": "Tinta Continua",
+        "color": "A Color",
+        "duplex": "No",
+        "conectividad": "USB",
+        "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Epson_logo.svg/330px-Epson_logo.svg.png"
+      },
+      "marca": "EPSON",
+      "modelo": "EPSON L3310",
       "especificaciones_texto": "IMPRESORA EPSON L3310 - RECARGA CONTINUA - MULTIFUNCIONAL - USB",
       "precio": 824990,
       "foto": "https://media.falabella.com/falabellaCO/155556668_01/w=1200,h=1200,fit=pad"
     },
     {
-      "id": "IMP20",
+      "id": "IMP24",
       "specs": {
         "tipo": "Multifuncional",
         "tecnologia": "Tinta Continua",
@@ -331,13 +395,13 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Epson_logo.svg/330px-Epson_logo.svg.png"
       },
       "marca": "EPSON",
-      "modelo": "L3351",
+      "modelo": "EPSON L3351",
       "especificaciones_texto": "IMPRESORA EPSON L3351 - RECARGA CONTINUA - MULTIFUNCIONAL - WIFI",
       "precio": 969990,
       "foto": "https://agaval.vtexassets.com/arquivos/ids/3626222-800-800?v=639204940656370000&width=800&height=800&aspect=true"
     },
     {
-      "id": "IMP21",
+      "id": "IMP25",
       "specs": {
         "tipo": "Multifuncional",
         "tecnologia": "Tinta Continua",
@@ -347,13 +411,13 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Epson_logo.svg/330px-Epson_logo.svg.png"
       },
       "marca": "EPSON",
-      "modelo": "L4360",
+      "modelo": "EPSON L4360",
       "especificaciones_texto": "IMPRESORA EPSON L4360 - RECARGA CONTINUA - MULTIFUNCIONAL - WIFI - IMPRESION DUPLEX",
       "precio": 1164990,
       "foto": "https://http2.mlstatic.com/D_NQ_NP_611907-MEC93719140633_092025-O.webp"
     },
     {
-      "id": "IMP22",
+      "id": "IMP26",
       "specs": {
         "tipo": "Multifuncional",
         "tecnologia": "Tinta Continua",
@@ -363,13 +427,13 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Epson_logo.svg/330px-Epson_logo.svg.png"
       },
       "marca": "EPSON",
-      "modelo": "L5590",
+      "modelo": "EPSON L5590",
       "especificaciones_texto": "IMPRESORA EPSON L5590 - MULTIFUNCIONAL - TINTA CONTINUA - WIFI - ADF - PUERTO LAN",
-      "precio": 1339990,
+      "precio": 1434990,
       "foto": "https://http2.mlstatic.com/D_Q_NP_696469-MLA99990155389_112025-F.webp"
     },
     {
-      "id": "IMP23",
+      "id": "IMP27",
       "specs": {
         "tipo": "Solo Impresión",
         "tecnologia": "Tinta Continua",
@@ -379,7 +443,7 @@
         "enlace_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Epson_logo.svg/330px-Epson_logo.svg.png"
       },
       "marca": "EPSON",
-      "modelo": "L8050",
+      "modelo": "EPSON L8050",
       "especificaciones_texto": "IMPRESORA EPSON L8050 - FOTOGRAFICA - RECARGA CONTINUA - WIFI - IMPRIME SOBRE CD",
       "precio": 2499990,
       "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvTRAKvKR3WaT6FvkTNU6qASZ9QGvh0reVRA&s"
@@ -412,7 +476,7 @@
   "rangos": {
     "Precio": {
       "min": 599990,
-      "max": 2704990
+      "max": 3664990
     }
   }
 }
